@@ -1,0 +1,113 @@
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Composer authentication credentials
+**/auth.json
+
+# ==========================================
+# Dependencies
+# ==========================================
+
+**/vendor/
+**/node_modules/
+
+# ==========================================
+# Build output
+# ==========================================
+
+# React / Vite
+frontend/dist/
+frontend/dist-ssr/
+
+# Laravel / Vite
+backend/public/build/
+backend/public/hot
+backend/public/storage/
+
+# ==========================================
+# Uploaded files and generated storage
+# ==========================================
+
+# Game builds, covers, screenshots and uploads
+backend/storage/app/public/**
+backend/storage/app/private/**
+
+# Laravel runtime files
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/framework/testing/*
+
+# Preserve Laravel storage placeholder files
+!backend/storage/app/public/.gitignore
+!backend/storage/app/public/**/.gitignore
+!backend/storage/app/private/.gitignore
+!backend/storage/app/private/**/.gitignore
+!backend/storage/logs/.gitignore
+!backend/storage/framework/cache/.gitignore
+!backend/storage/framework/sessions/.gitignore
+!backend/storage/framework/views/.gitignore
+!backend/storage/framework/testing/.gitignore
+
+# Laravel generated bootstrap cache
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+
+# Laravel storage encryption keys
+backend/storage/*.key
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/coverage/
+**/clover.xml
+
+# ==========================================
+# Editor and IDE files
+# ==========================================
+
+.vscode/
+.idea/
+.phpactor.json
+*.code-workspace
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Local tool and cache files
+# ==========================================
+
+.cache/
+*.local
