@@ -1,0 +1,76 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/auth.json
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Frontend and Laravel build output
+frontend/dist/
+frontend/dist-ssr/
+backend/public/build/
+backend/public/hot
+backend/public/storage/
+
+# Uploaded game builds, covers, screenshots, and generated storage
+backend/storage/app/public/**
+backend/storage/app/private/**
+
+# Laravel runtime files
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/framework/testing/*
+
+# Keep Laravel storage placeholder files
+!backend/storage/app/public/.gitignore
+!backend/storage/app/public/**/.gitignore
+!backend/storage/app/private/.gitignore
+!backend/storage/app/private/**/.gitignore
+!backend/storage/logs/.gitignore
+!backend/storage/framework/cache/.gitignore
+!backend/storage/framework/sessions/.gitignore
+!backend/storage/framework/views/.gitignore
+!backend/storage/framework/testing/.gitignore
+
+# Laravel generated bootstrap cache and storage keys
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+backend/storage/*.key
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# PHPUnit and coverage output
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/coverage/
+**/clover.xml
+
+# Editors and IDEs
+.vscode/
+.idea/
+.phpactor.json
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local tool caches
+.cache/
+*.local
